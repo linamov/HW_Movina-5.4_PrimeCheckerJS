@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime Number Checker</title>
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+    <style>
+        body {
+            font-family: 'Comic Sans MS', sans-serif;
+            padding: 30px;
+            background-color: #f9f9f9;
+            text-align: center;
+        }
+        h1 {
+            color: #8a2be2;
+        }
+        p {
+            color: #333;
+        }
+        button {
+            background: linear-gradient(45deg, #ff7f50, #ff6347);
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            border-radius: 25px;
+            cursor: pointer;
+            color: white;
+            font-weight: bold;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+        #result {
+            margin-top: 25px;
+            font-size: 20px;
+            color: #0066cc;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>🧐 Let's check if your number is PRIME!</h1>
+    <p>Click the funky button and enter a number. The magic will appear below!</p>
+    <button id="runButton">Check Prime</button>
+    <div id="result"></div>
+    <script src="script.js"></script>
+</body>
+</html>
